@@ -1,0 +1,21 @@
+# Static site: no build step. Netlify publishes this folder as-is.
+[build]
+  publish = "."
+
+# Keep every audit out of Google and other search engines
+[[headers]]
+  for = "/audit/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Anyone opening /audit/ on its own goes back to the homepage
+[[redirects]]
+  from = "/audit"
+  to = "/"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/audit/"
+  to = "/"
+  status = 302
+  force = true

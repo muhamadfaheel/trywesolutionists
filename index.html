@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We Solutionists: Amazon listing image design</title>
+<meta name="claude:search" content="A landing page for a small studio that designs Amazon listing images and A+ Content. Animated rows of real listing images in the hero, services, a beverage brand case study with before and after images, a free audit offer, process, FAQ and an animated contact form. Warm off-white with deep teal-green and apricot accents.">
+<meta name="description" content="Amazon listing images and A+ Content built from your real product photos. Start with a free listing image audit.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#234B43">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-800-normal.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-500-normal.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans-latin-600-normal.woff2);font-weight:600;font-display:swap}
+:root{color-scheme:light;--paper:#F8F6F1;--ink:#18212B;--soft:#4B5563;--deep:#234B43;--mid:#3F6D61;--light:#DCEAE3;--accent:#D2884A;--clay:#A4553F;--line:#E2DFD6;--r:20px;--display:"Bricolage Grotesque",Georgia,serif;--body:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:14px 0 10px}
+h3{font-size:20px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 10px}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+.lede{font-size:18px;color:var(--soft);max-width:620px}
+.chip{display:inline-flex;gap:8px;align-items:center;background:var(--light);color:var(--deep);font-weight:600;font-size:14px;border-radius:999px;padding:5px 13px}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px var(--body);text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(24,33,43,.5)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.dark{background:var(--ink);color:#fff}.ghost{background:transparent;color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(248,246,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.s{border-color:var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+.logo img{width:34px;height:34px}
+.links{display:flex;gap:26px;font-size:16px}.links a{text-decoration:none;color:var(--soft);position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--accent);transition:width .25s}.links a:hover{color:var(--ink)}.links a:hover::after{width:100%}
+.nav .btn{white-space:nowrap}
+@media(max-width:880px){.links{display:none}}
+@media(max-width:420px){.logo{font-size:17px}.logo img{width:30px;height:30px}.nav .btn{padding:0 15px;font-size:14px;min-height:42px}}
+</style>
+<nav class="nav" id="nav"><div class="w">
+ <a class="logo" href="#top"><img src="logo.svg" alt="" width="34" height="34">We Solutionists</a>
+ <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+ <a class="btn dark" href="#contact">Get a free audit</a>
+</div></nav>
+
+<style>
+.hero{padding:56px 0 0;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto;height:520px;background:radial-gradient(closest-side,rgba(220,234,227,.9),transparent 70%);z-index:-1}
+.hero h1{font-size:clamp(40px,6.6vw,76px);font-weight:800;max-width:980px;margin:18px auto 16px}
+.hero h1 em{font-style:normal;color:var(--mid);position:relative;white-space:nowrap}
+.hero h1 em svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
+.hero h1 em path{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.2s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .lede{margin:0 auto}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 22px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;color:var(--soft);font-size:15px}
+.ticks span::before{content:"✓";color:var(--mid);font-weight:700;margin-right:7px}
+.up{animation:up .8s ease both}.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.4s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.wall{margin-top:48px;display:grid;gap:14px;transform:rotate(-2deg) scale(1.04);padding:10px 0 40px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.row{display:flex;gap:14px;width:max-content;animation:slide 60s linear infinite}
+.row.r2{animation-direction:reverse;animation-duration:70s}
+.wall:hover .row{animation-play-state:paused}
+.row img{height:clamp(190px,21vw,280px);width:auto;border-radius:16px;box-shadow:0 18px 36px -20px rgba(24,33,43,.45);transition:transform .3s}
+.row img:hover{transform:scale(1.05)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<header class="hero" id="top">
+ <div class="w">
+  <span class="chip up">Amazon listing images &amp; A+ Content</span>
+  <h1 class="up d1">Listing images that <em>sell the click<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 10 C 80 2, 200 2, 298 8" fill="none" stroke="#D2884A" stroke-width="5" stroke-linecap="round"/></svg></em> and the cart.</h1>
+  <p class="lede up d2">I design Amazon gallery images and A+ Content from your real product photos: clear, compliant and easy to read on a phone.</p>
+  <div class="ctas up d3"><a class="btn dark" href="#contact">Get a free listing audit →</a><a class="btn ghost" href="#work">See the work</a></div>
+  <div class="ticks up d4"><span>Real product photos</span><span>Main image rules checked</span><span>Editable Figma files</span></div>
+ </div>
+ <div class="wall" aria-label="Examples of product and listing visuals">
+  <div class="row" id="r1"></div>
+  <div class="row r2" id="r2"></div>
+ </div>
+</header>
+
+<style>
+#work{background:var(--deep);color:#fff;padding:72px 0}
+#work .chip{background:rgba(220,234,227,.14);color:var(--light)}
+#work .lede{color:#C9DCD3}
+.case{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:center;margin-top:28px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.facts div{background:rgba(255,255,255,.06);border:1px solid rgba(220,234,227,.18);border-radius:14px;padding:14px}
+.facts b{display:block;font-family:var(--display);font-size:24px;font-weight:800;color:#fff}
+.facts span{font-size:14px;color:#C9DCD3}
+.ba{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);user-select:none;touch-action:pan-y;background:#fff}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .af{clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%)}
+.ba .knob{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--deep);display:grid;place-items:center;transform:translate(-50%,-50%);font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.ba .lb{position:absolute;top:14px;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(24,33,43,.75);color:#fff}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tabs button{font:600 14px var(--body);border-radius:999px;border:1px solid rgba(220,234,227,.35);background:transparent;color:var(--light);padding:9px 16px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--light);color:var(--deep)}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:28px}
+.grid6 img{border-radius:12px;aspect-ratio:1;object-fit:cover;transition:transform .3s}.grid6 img:hover{transform:translateY(-4px)}
+.more{columns:3 260px;column-gap:14px}
+.more figure{margin:0 0 14px;break-inside:avoid;position:relative;border-radius:16px;overflow:hidden;background:#fff}
+.more img{width:100%;transition:transform .5s}
+.more figure:hover img{transform:scale(1.04)}
+.more figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(18,24,32,.85));color:#fff;display:flex;flex-direction:column}
+.more figcaption b{font-family:var(--display);font-size:18px}.more figcaption span{font-size:14px;color:#D6DEE6}
+@media(max-width:900px){.case{grid-template-columns:1fr}}
+</style>
+<section id="work"><div class="w">
+ <span class="chip">Selected work</span>
+ <h2>Wipeout Beverages <span style="font-size:.55em;font-weight:600;color:#C9DCD3">· Amazon listing images</span></h2>
+ <div class="case">
+  <div class="rv">
+   <p class="lede">A canned brewed-tea brand with four Amazon listings. I replaced weak slots, like other flavours' pack shots, with images that answer buyer questions: caffeine compared with coffee, can size, flavour and sugar. I also fixed wording and removed promo text.</p>
+   <div class="facts">
+    <div><b>4</b><span>Listings redesigned</span></div>
+    <div><b>20</b><span>New listing images</span></div>
+    <div><b>Real cans</b><span>Product photos, never redrawn</span></div>
+    <div><b>Figma kits</b><span>Editable files delivered</span></div>
+   </div>
+   <p style="color:#C9DCD3;font-size:15px;margin-top:10px" id="baNote">Drag the slider to compare before and after.</p>
+  </div>
+  <div class="rv">
+   <div class="tabs" role="group" aria-label="Choose example" id="tabs"></div>
+   <div class="ba" id="ba">
+    <img id="baB" src="img/ba1_before.jpg" alt="Before: original Wipeout image" width="900" height="900">
+    <img id="baA" class="af" src="img/ba1_after.jpg" alt="After: redesigned Wipeout image" width="900" height="900">
+    <span class="lb" style="left:14px">Before</span><span class="lb" style="right:14px">After</span>
+    <div class="bar"></div><div class="knob">⇆</div>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" id="baR">
+   </div>
+  </div>
+ </div>
+ <h3 style="color:#fff;font-size:26px;margin:56px 0 6px">More work</h3>
+ <p style="color:#C9DCD3;margin-bottom:20px">Product visuals, packaging and campaign creatives.</p>
+ <div class="more" id="more"></div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:26px}
+.svc .card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc .card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -26px rgba(24,33,43,.45);border-color:var(--light)}
+.svc .ic{width:46px;height:46px;border-radius:13px;background:var(--light);display:grid;place-items:center;margin-bottom:14px}
+.svc ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:15px}.svc li{margin:3px 0}
+</style>
+<section id="services"><div class="w">
+ <span class="chip">Services</span>
+ <h2>What I design</h2>
+ <p class="lede">Everything a shopper sees on Amazon, from search results to your Storefront, designed for phones first.</p>
+ <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.audit{background:var(--light);border-radius:28px;padding:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.checks{display:grid;gap:10px}
+.checks div{background:#fff;border-radius:14px;padding:13px 16px;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.checks i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.checks b{display:block;font-family:var(--display);font-weight:600}.checks span{color:var(--soft);font-size:15px}
+@media(max-width:860px){.audit{grid-template-columns:1fr;padding:28px}}
+</style>
+<section id="audit" style="padding-top:8px"><div class="w">
+ <div class="audit rv">
+  <div>
+   <span class="chip" style="background:#fff">Free, no obligation</span>
+   <h2>See it before you commit</h2>
+   <p class="lede">Send your Amazon link. I'll review every image slot and make one concept image from your own photos. The audit is yours to use either way.</p>
+   <a class="btn dark" href="#contact" style="margin-top:8px">Send me your listing →</a>
+  </div>
+  <div class="checks" id="checks"></div>
+ </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:26px;position:relative}
+.steps .card{position:relative}
+.steps .n{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--accent);margin-bottom:12px;display:block}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.vs ul{list-style:none;margin:8px 0 0;padding:0}
+.vs li{padding:9px 0 9px 32px;border-top:1px solid var(--line);position:relative}
+.vs li::before{position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.vs .no li::before{content:"✕";background:#F4DDD3;color:var(--clay)}.vs .yes li::before{content:"✓";background:var(--light);color:var(--deep)}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+</style>
+<section id="process" style="background:#fff;border-block:1px solid var(--line)"><div class="w">
+ <span class="chip">Process</span>
+ <h2>How a project runs</h2>
+ <div class="steps">
+  <div class="card rv"><span class="n">01</span><h3>Audit &amp; brief</h3><p style="color:var(--soft);margin:0">I review your listing and claims, then agree the image plan with you slot by slot.</p></div>
+  <div class="card rv"><span class="n">02</span><h3>Concepts &amp; revisions</h3><p style="color:var(--soft);margin:0">I design from your real product photos and refine with your feedback.</p></div>
+  <div class="card rv"><span class="n">03</span><h3>Upload-ready files</h3><p style="color:var(--soft);margin:0">Final JPGs sized for Amazon, plus layered editable files and product cutouts.</p></div>
+ </div>
+ <div class="vs">
+  <div class="card no rv" style="background:var(--paper)"><h3>Common problems</h3><ul><li>Text, badges or props on the main image</li><li>Empty image slots</li><li>Icons too small to read on a phone</li><li>Claims that are hard to back up</li></ul></div>
+  <div class="card yes rv" style="background:var(--paper)"><h3>What replaces them</h3><ul><li>A clean main image that follows Amazon's rules</li><li>Every slot answering a buyer question</li><li>Large, readable text built for mobile</li><li>Careful, provable wording</li></ul></div>
+ </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:center}
+.ph{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--light)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .mono{position:absolute;inset:0;display:none;place-items:center;font-family:var(--display);font-weight:800;font-size:110px;color:var(--deep)}
+.ph.none .mono{display:grid}.ph.none img{display:none}
+.ph::after{content:"";position:absolute;right:-18px;bottom:-18px;width:90px;height:90px;border-radius:50%;background:var(--accent);opacity:.9;z-index:-1}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tools span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+@media(max-width:820px){.about{grid-template-columns:1fr}.ph{max-width:300px}}
+</style>
+<section id="about"><div class="w about">
+ <div class="ph rv" id="ph"><img src="img/faheel.jpg" alt="Muhammad Faheel" width="680" height="850" onerror="this.parentNode.classList.add('none')"><div class="mono" aria-hidden="true">MF</div></div>
+ <div class="rv">
+  <span class="chip">About</span>
+  <h2>Hi, I'm Muhammad Faheel</h2>
+  <p class="lede">I run We Solutionists, a small design studio focused on Amazon listings. You work directly with me, from the first audit to the final files.</p>
+  <p style="color:var(--soft)">My approach is simple: use your real product, follow Amazon's rules, and make every image answer one question a shopper has.</p>
+  <div class="tools"><span>Photoshop</span><span>Illustrator</span><span>Figma</span><span>Email</span><span>Slack</span><span>Google Drive</span></div>
+ </div>
+</div></section>
+
+<style>
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px;transition:border-color .2s}
+details[open]{border-color:var(--mid)}
+summary{cursor:pointer;list-style:none;padding:17px 0;font-family:var(--display);font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:26px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);padding-bottom:16px;margin:0}
+.faqw{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px}
+@media(max-width:820px){.faqw{grid-template-columns:1fr}}
+</style>
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)"><div class="w faqw">
+ <div><span class="chip">FAQ</span><h2>Questions</h2><p class="lede">Can't find your answer? Email <a href="mailto:hello@trywesolutionists.com">hello@trywesolutionists.com</a>.</p></div>
+ <div id="faqs"></div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:#fff;padding:72px 0}
+#contact .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+#contact .lede{color:#C5CAD6}
+.how{display:grid;gap:14px;margin:24px 0}
+.how div{display:grid;grid-template-columns:38px 1fr;gap:12px;color:#C5CAD6}
+.how i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-weight:700}
+.how b{color:#fff;display:block}
+.mailto{font-family:var(--display);font-size:20px;font-weight:600;color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:30px;position:relative;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.f{position:relative;margin-bottom:16px}
+.f input,.f textarea,.f select{width:100%;font:16px var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:22px 16px 8px;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none}
+.f textarea{min-height:110px;resize:vertical}
+.f label{position:absolute;left:17px;top:16px;color:var(--soft);pointer-events:none;transition:all .2s ease;font-size:16px}
+.f input:focus,.f textarea:focus,.f select:focus{border-color:var(--mid);background:#fff;box-shadow:0 0 0 4px rgba(63,109,97,.14);outline:none}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f textarea:focus+label,.f textarea:not(:placeholder-shown)+label{top:7px;font-size:12px;color:var(--mid);font-weight:600}
+.f.sel label{top:7px;font-size:12px;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 16px;border:0;padding:0}
+.pick legend{font-size:14px;color:var(--soft);margin-bottom:8px;font-weight:600}
+.pick label{cursor:pointer}
+.pick input{position:absolute;opacity:0}
+.pick span{display:inline-flex;min-height:40px;align-items:center;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-weight:600;transition:all .2s}
+.pick input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff;transform:scale(1.04)}
+.pick input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.f.err input,.f.err textarea{border-color:var(--clay);animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.send{width:100%;background:var(--deep);color:#fff;border-color:var(--deep);position:relative;overflow:hidden}
+.send .sp{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none}
+.send.busy .sp{display:block}.send.busy .t{opacity:.8}
+@keyframes spin{to{transform:rotate(360deg)}}
+.msg{font-size:14px;margin-top:10px;min-height:20px;color:var(--clay)}
+.done{position:absolute;inset:0;background:#fff;display:grid;place-items:center;text-align:center;padding:30px;opacity:0;pointer-events:none;transition:opacity .4s}
+form.ok .done{opacity:1;pointer-events:auto}
+.done svg{width:84px;height:84px;margin:0 auto 14px}
+.done circle{stroke-dasharray:240;stroke-dashoffset:240}.done path{stroke-dasharray:60;stroke-dashoffset:60}
+form.ok .done circle{animation:dash .6s ease forwards}form.ok .done path{animation:dash .4s .5s ease forwards}
+@keyframes dash{to{stroke-dashoffset:0}}
+.hp{position:absolute;left:-9999px}
+@media(max-width:860px){#contact .w{grid-template-columns:1fr}}
+@media(max-width:480px){.two{grid-template-columns:1fr;gap:0}form{padding:22px}}
+</style>
+<section id="contact"><div class="w">
+ <div class="rv">
+  <h2>Start with a free audit</h2>
+  <p class="lede">No call or pitch deck needed. Just send your listing link.</p>
+  <div class="how">
+   <div><i>1</i><span><b>Send your Amazon link</b>One listing is enough to start.</span></div>
+   <div><i>2</i><span><b>Get your audit and a concept</b>A slot-by-slot review plus one image made from your photos.</span></div>
+   <div><i>3</i><span><b>Decide what's next</b>Use the ideas yourself, or have me redesign the rest.</span></div>
+  </div>
+  <p style="color:#9AA1B2;margin:0">Prefer email?</p>
+  <a class="mailto" href="mailto:hello@trywesolutionists.com">hello@trywesolutionists.com</a>
+ </div>
+ <form id="form" class="rv" action="https://formspree.io/f/mdezdpla" method="POST" novalidate>
+  <h3 style="font-size:24px;margin-bottom:18px">Request your free audit</h3>
+  <div class="two">
+   <div class="f"><input id="name" name="name" type="text" placeholder=" " autocomplete="name" required><label for="name">Your name</label></div>
+   <div class="f"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="email">Email</label></div>
+  </div>
+  <div class="f"><input id="brand" name="brand" type="text" placeholder=" " autocomplete="organization"><label for="brand">Brand name</label></div>
+  <div class="f"><input id="link" name="amazon_link" type="url" placeholder=" " required><label for="link">Amazon listing link</label></div>
+  <fieldset class="pick"><legend>What do you need?</legend>
+   <label><input type="checkbox" id="n1" name="needs" value="Free audit" checked><span>Free audit</span></label>
+   <label><input type="checkbox" id="n2" name="needs" value="Main image"><span>Main image</span></label>
+   <label><input type="checkbox" id="n3" name="needs" value="Gallery images"><span>Gallery images</span></label>
+   <label><input type="checkbox" id="n4" name="needs" value="A+ Content"><span>A+ Content</span></label>
+   <label><input type="checkbox" id="n5" name="needs" value="Storefront"><span>Storefront</span></label>
+  </fieldset>
+  <div class="f"><textarea id="message" name="message" placeholder=" "></textarea><label for="message">Anything I should focus on? (optional)</label></div>
+  <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn send" type="submit" id="send"><span class="sp"></span><span class="t">Send request →</span></button>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  <div class="done" aria-live="polite"><div>
+   <svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="38" fill="none" stroke="#3F6D61" stroke-width="5"/><path d="M26 43 l11 11 l21 -23" fill="none" stroke="#3F6D61" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <h3 style="font-size:24px">Thanks, it's on its way!</h3>
+   <p style="color:var(--soft)">I'll reply to your email with next steps.</p>
+   <button type="button" class="btn ghost" id="again" style="margin-top:8px">Send another</button>
+  </div></div>
+ </form>
+</div></section>
+
+<style>
+footer{background:#111820;color:#9AA1B2;padding:56px 0 26px;font-size:15px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer h4{font-family:var(--display);color:#fff;font-size:16px;font-weight:600;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:7px 0}
+footer a{color:#C5CAD6;text-decoration:none;transition:color .2s}footer a:hover{color:var(--accent)}
+footer .logo{color:#fff;margin-bottom:12px}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(34px,7vw,92px);color:#1E2833;letter-spacing:-.03em;line-height:1;margin:40px 0 18px;white-space:nowrap;overflow:hidden}
+.bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid #222C38;padding-top:20px;font-size:14px}
+.top{display:inline-flex;align-items:center;gap:6px}
+@media(max-width:820px){.ft{grid-template-columns:1fr 1fr}}
+</style>
+<footer><div class="w">
+ <div class="ft">
+  <div>
+   <a class="logo" href="#top"><img src="logo.svg" alt="" width="34" height="34">We Solutionists</a>
+   <p style="max-width:320px">Amazon listing images and A+ Content, built from your real product photos.</p>
+   <a class="btn" href="#contact" style="background:var(--accent);border-color:var(--accent);color:var(--ink);margin-top:6px;min-height:44px">Get a free audit</a>
+  </div>
+  <div><h4>Services</h4><ul><li><a href="#services">Main images</a></li><li><a href="#services">Infographics</a></li><li><a href="#services">A+ Content</a></li><li><a href="#services">Brand Story</a></li><li><a href="#services">Storefront</a></li><li><a href="#audit">Listing audits</a></li></ul></div>
+  <div><h4>Studio</h4><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+  <div><h4>Contact</h4><ul><li><a href="mailto:hello@trywesolutionists.com">hello@trywesolutionists.com</a></li><li>trywesolutionists.com</li><li><a href="#contact">Request an audit</a></li></ul></div>
+ </div>
+ <div class="big" aria-hidden="true">We Solutionists</div>
+ <div class="bot"><span>© 2026 We Solutionists. All rights reserved.</span><a class="top" href="#top">Back to top ↑</a></div>
+</div></footer>
+
+<script>{
+const R1=['p_sushi','h02','p_whey1','h04','p_grasse','h03','p_sheers','h01'],R2=['h07','p_ahmed','h05','p_bombom','h10','p_whey2','h11','h08'];
+const row=a=>[...a,...a].map(n=>`<img src="img/${n}.jpg" alt="" loading="lazy">`).join('');
+document.getElementById('r1').innerHTML=row(R1);
+document.getElementById('r2').innerHTML=row(R2);
+const W=[['p_grasse','Grasse Perfume','Launch key visual'],['p_whey1','Whey Water','Can design & mockups'],['p_sheers','Sheers','Product key visual'],['p_sushi','Here Sushi','Promo poster'],['p_ahmed','Ahmed Al Maghribi','Offer creative'],['p_bombom','Bom Bom','Social creative']];
+document.getElementById('more').innerHTML=W.map(([i,t,d])=>`<figure class="rv"><img src="img/${i}.jpg" alt="${t}: ${d}" loading="lazy"><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
+const V=[['Main image','A white-background hero that shows exactly what arrives.',['Pure white, product only','Every piece visible','Square, zoom-ready'],'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 14l2-3 2 2 2-3"/>'],
+['Infographics','Gallery images that answer one buyer question each.',['Size and fit guides','Feature callouts','What\'s in the box'],'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'],
+['Lifestyle images','Your real product placed in scenes that show how it\'s used.',['In-use scenes','Room and setting shots','Real product, never redrawn'],'<circle cx="12" cy="10" r="3"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'],
+['Comparison images','Clear, provable comparisons against the alternatives.',['Vs. other materials or formats','Variant and size comparisons','Claims checked'],'<path d="M12 3v18M5 8h4M5 12h4M15 8h4M15 16h4"/>'],
+['A+ Content','Basic and Premium A+ modules in one consistent style.',['Module layouts','Comparison modules','Readable mobile text'],'<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/>'],
+['Brand Story','The carousel that appears across all your listings.',['Brand cards','Product links','Matches your gallery'],'<path d="M4 6h16M4 12h16M4 18h10"/>'],
+['Amazon Storefront','Store pages and banners that look like one brand.',['Header and banners','Category tiles','Mobile layouts'],'<path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/>'],
+['Listing image audit','A slot-by-slot review of your gallery, claims and A+.',['Main image compliance','Mobile readability','9-slot gallery plan'],'<circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/>']];
+document.getElementById('svc').innerHTML=V.map(([t,d,l,p],k)=>`<div class="card rv" style="transition-delay:${k*.08}s"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#234B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></div><h3>${t}</h3><p style="color:var(--soft);margin:0">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const C=[['Main image compliance','Text, props, background, fill and shape.'],['Every image slot','What works, what to fix, what\'s missing.'],['Claims to review','Wording that may need proof.'],['Mobile readability','How each image reads on a phone.'],['One concept image','Made from your real product photos.']];
+document.getElementById('checks').innerHTML=C.map(([t,d],k)=>`<div><i>${k+1}</i><span><b>${t}</b>${d}</span></div>`).join('');
+const F=[['Is the audit really free?','Yes. You get the slot-by-slot audit and one concept image with no obligation. Use the ideas yourself if you like.'],
+['How is pricing worked out?','Projects are quoted after the audit, based on how many images and A+ modules you need. You get a clear quote before any work starts.'],
+['Do you use AI to make the images?','Your product is always your real product, from your own photos. Backgrounds and scenes come from licensed stock or are generated separately, never the product itself.'],
+['Will the images follow Amazon\'s rules?','Main images are built to Amazon\'s main image requirements, and claims are reviewed. Final approval of claims on your label is always yours.'],
+['Do I get editable files?','Yes. Along with upload-ready JPGs you get layered files and transparent product cutouts, so your team can make small edits later.'],
+['How do we work together?','By email, with Slack or a call if you prefer. I work with brands in any time zone.']];
+document.getElementById('faqs').innerHTML=F.map(([q,a],k)=>`<details${k?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const P=[['Cross-sell → caffeine','Slot 8 showed another flavour\'s pack shot. Now it explains the caffeine.'],['Wording fixed','"Energy" claims rewritten as "All Day Tea", with the right can.'],['Right flavour','The image showed Sweet Tea on the Half-Pipe listing. Now it shows Half-Pipe.'],['Promo removed','"Save 15% when you subscribe" taken off the image.']];
+document.getElementById('tabs').innerHTML=P.map(([t],k)=>`<button type="button" aria-pressed="${!k}" data-i="${k}">${t}</button>`).join('');
+const baA=document.getElementById('baA'),baB=document.getElementById('baB'),baR=document.getElementById('baR'),box=document.getElementById('ba');
+const setBA=v=>{baA.style.clipPath=`inset(0 0 0 ${v}%)`;box.querySelector('.bar').style.left=v+'%';box.querySelector('.knob').style.left=v+'%'};
+baR.addEventListener('input',()=>setBA(baR.value));
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));const i=+b.dataset.i+1;baB.src=`img/ba${i}_before.jpg`;baA.src=`img/ba${i}_after.jpg`;document.getElementById('baNote').textContent=P[i-1][1]+' Drag to compare.';baR.value=50;setBA(50)}));
+document.getElementById('baNote').textContent=P[0][1]+' Drag to compare.';
+
+const form=document.getElementById('form'),msg=document.getElementById('msg'),send=document.getElementById('send');
+const need=['name','email','link'];
+form.addEventListener('submit',async e=>{
+ e.preventDefault();msg.textContent='';let bad=false;
+ need.forEach(id=>{const el=document.getElementById(id),f=el.closest('.f');f.classList.remove('err');if(!el.checkValidity()||!el.value.trim()){void f.offsetWidth;f.classList.add('err');bad=true}});
+ if(bad){msg.textContent='Please fill in your name, a valid email and your Amazon link.';return}
+ send.classList.add('busy');send.disabled=true;
+ try{
+  const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+  if(!r.ok)throw 0;
+  form.classList.add('ok');
+ }catch(_){msg.textContent='Something went wrong sending the form. Please email hello@trywesolutionists.com instead.'}
+ finally{send.classList.remove('busy');send.disabled=false}
+});
+document.getElementById('again').addEventListener('click',()=>{form.reset();form.classList.remove('ok')});
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
